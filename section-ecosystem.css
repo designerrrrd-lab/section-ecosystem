@@ -10,3 +10,58 @@
 .feature-list.ordering-app {
     justify-content: center !important;
 }
+
+/* Ecosystem Card Animations - Only for viewports >= 992px */
+@media screen and (min-width: 992px) {
+
+    /* Base transition for all ecosystem cards */
+    .mockup-wrapper.light-mode.ecosystem-card {
+        transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+            flex 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: pointer;
+    }
+
+    /* Active (open) state - 55% width */
+    .mockup-wrapper.light-mode.ecosystem-card.is-active {
+        width: 55% !important;
+        flex: 0 0 55%;
+    }
+
+    /* Closed state - 21.24% width */
+    .mockup-wrapper.light-mode.ecosystem-card.is-closed {
+        width: 21.24% !important;
+        flex: 0 0 21.24%;
+        min-width: 21.24%;
+    }
+
+    /* Feature list containers transitions */
+    .orderingapp-featurelist,
+    .driverapp-featurelist,
+    .merchantapp-featurelist {
+        transition: padding 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+            opacity 0.3s ease;
+    }
+
+    /* Show feature list when card is active */
+    .mockup-wrapper.ecosystem-card.is-active .feature-list.driver-app,
+    .mockup-wrapper.ecosystem-card.is-active .feature-list.merchant-app {
+        display: flex !important;
+    }
+
+    /* Hide feature list when card is closed */
+    .mockup-wrapper.ecosystem-card.is-closed .feature-list {
+        display: none !important;
+    }
+
+    /* Feature list fixed width to prevent reflow */
+    .feature-list.ordering-app,
+    .feature-list.driver-app,
+    .feature-list.merchant-app {
+        flex-shrink: 0;
+    }
+
+    /* Content wrapper flex behavior */
+    .content_wrapper.ecosystem {
+        flex-wrap: nowrap;
+    }
+}

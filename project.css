@@ -3176,6 +3176,16 @@ figcaption {
     max-height: 730px
 }
 
+.mockup-wrapper.light-mode.ecosystem-card.driver-app,
+.mockup-wrapper.light-mode.ecosystem-card.merchant-app {
+    flex-flow: column;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    min-width: 21.24%;
+    display: flex
+}
+
 .mockup-wrapper.light-mode {
     border: 1px solid var(--wf-light--stroke-feature-mockup);
     background-color: var(--wf-light--bg-mockup);
@@ -3203,6 +3213,16 @@ figcaption {
     display: flex
 }
 
+.mockup-wrapper.light-mode.ecosystem-card.driver-app,
+.mockup-wrapper.light-mode.ecosystem-card.merchant-app {
+    flex-flow: column;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    min-width: 21.24%;
+    display: flex
+}
+
 .mockup-wrapper.light-mode.delivery-integration {
     aspect-ratio: auto;
     width: 100%
@@ -3221,22 +3241,23 @@ figcaption {
     width: 100%
 }
 
-.mockup-wrapper.light-mode.ecosystem-card.driver-app {
-    aspect-ratio: 128/337;
+.mockup-wrapper.light-mode.ecosystem-card.driver-app,
+.mockup-wrapper.light-mode.ecosystem-card.merchant-app {
     flex-flow: column;
     justify-content: space-between;
     align-items: center;
-    width: 32vw;
+    width: auto;
+    min-width: 21.24%;
     display: flex
 }
 
+.mockup-wrapper.light-mode.ecosystem-card.driver-app,
 .mockup-wrapper.light-mode.ecosystem-card.merchant-app {
-    aspect-ratio: 128/336;
     flex-flow: column;
     justify-content: space-between;
     align-items: center;
-    width: 32vw;
-    height: auto;
+    width: auto;
+    min-width: 21.24%;
     display: flex
 }
 
@@ -3244,7 +3265,6 @@ figcaption {
     flex-flow: column;
     justify-content: space-between;
     align-items: flex-start;
-    min-width: 280px;
     display: flex
 }
 
@@ -3360,6 +3380,7 @@ figcaption {
     justify-content: center;
     align-items: center;
     width: 100%;
+    min-height: 102px;
     padding-top: 28px;
     padding-bottom: 28px;
     padding-left: 28px
@@ -3541,6 +3562,10 @@ figcaption {
 
 .heading-style-h5.dark-mode {
     color: var(--wf-dark--heading-style-h3)
+}
+
+.hide {
+    display: none
 }
 
 .feature-wrapper {
