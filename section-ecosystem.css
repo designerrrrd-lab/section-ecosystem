@@ -1,0 +1,12 @@
+.feature-name-para-wrapper.light-mode.ecosystem {
+    min-height: 102px !important;
+}
+
+.name-subtext-wrapper {
+    gap: 4px !important;
+}
+
+.mockup-wrapper.ecosystem-card.is-active [class*="-featurelist"],
+.feature-list.ordering-app {
+    justify-content: center !important;
+}
